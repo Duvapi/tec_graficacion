@@ -1,0 +1,2 @@
+0.000000	20.555256	asintota_vertical
+20.555256	36.362449	asintota_horizontal

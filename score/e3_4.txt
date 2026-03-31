@@ -1,0 +1,3 @@
+0.000000	21.807721	hasta_eq3
+21.807721	29.593034	hasta_signo_der
+29.593034	42.951922	hasta_texto_inflexion

@@ -1,0 +1,345 @@
+%Diapositiva 1
+\section*{Técnicas de graficación}
+
+¿Tabular es una técnica suficiente para describir la gráfica de una curva \(y=g(x)\)?
+
+Considere
+\[
+g(x)=x^2\sen\left(\frac{1}{x}\right).
+\]
+
+\[
+\begin{array}{|c|c|}
+\hline
+x & g(x) \\
+\hline
+-1 & (-1)^2\sen\left(\frac{1}{-1}\right)\approx -0.84 \\
+\hline
+-0.5 & (-0.5)^2\sen\left(\frac{1}{-0.5}\right)\approx -0.23 \\
+\hline
+0.5 & (0.5)^2\sen\left(\frac{1}{0.5}\right)\approx 0.23 \\
+\hline
+1 & 1^2\sen\left(\frac{1}{1}\right)\approx 0.84 \\
+\hline
+\end{array}
+\]
+
+% Aquí va el bosquejo de la gráfica mostrado en la hoja.
+
+
+%Diapositiva 2
+\section*{Técnicas de graficación}
+
+¿Tabular es una técnica suficiente para describir la gráfica de una curva \(y=g(x)\)?
+
+Esta es la gráfica correcta de
+\[
+y=x^2\sen\left(\frac{1}{x}\right).
+\]
+
+% Aquí va la gráfica correcta dibujada en la hoja.
+
+
+%Diapositiva 3
+\section*{Técnicas de graficación}
+
+\[
+y=f(x), \qquad y=f'(x), \qquad y=f''(x)
+\]
+
+% Aquí va el esquema comparativo entre la función, su derivada y su segunda derivada.
+
+
+%Diapositiva 4
+\section*{Técnicas de graficación}
+
+Suponga que \(f\) es una función derivable en un intervalo abierto \((a,b)\).
+
+\[
+f'(x)>0 \;\Rightarrow\; f \text{ crece}
+\]
+
+\[
+f'(x)<0 \;\Rightarrow\; f \text{ decrece}
+\]
+
+\[
+f''(x)>0 \;\Rightarrow\; f \text{ es cóncava hacia arriba}
+\]
+
+\[
+f''(x)<0 \;\Rightarrow\; f \text{ es cóncava hacia abajo}
+\]
+
+
+%Diapositiva 5
+\section*{Guía para el trazado de curvas}
+
+Se recomienda determinar:
+
+\begin{enumerate}
+    \item Dominio.
+    \item Interceptos con los ejes coordenados.
+    \item Asíntotas.
+    \item Intervalos donde la función crece o decrece.
+    \item Valores máximos y mínimos locales.
+    \item Concavidad y puntos de inflexión.
+    \item Este ítem sobra.
+\end{enumerate}
+
+Con la información anterior, trazar la gráfica.
+
+
+%Diapositiva 6
+\section*{Ejemplo 1}
+
+Trazar la gráfica de la curva definida por
+\[
+f(x)=\frac{x^3}{3}-\frac{3x^2}{2}.
+\]
+
+\textbf{Solución.} Consideremos
+\[
+f(x)=\frac{x^3}{3}-\frac{3x^2}{2},
+\qquad \text{o equivalentemente} \qquad
+y=\frac{x^3}{3}-\frac{3x^2}{2}.
+\]
+
+\begin{enumerate}
+    \item \textbf{Dominio.}
+
+    Como \(f\) es un polinomio, su dominio es
+    \[
+    D_f=\mathbb{R}.
+    \]
+
+    \item \textbf{Interceptos.}
+
+    \textbf{Con el eje \(y\):} hacemos \(x=0\).
+    \[
+    f(0)=\frac{0^3}{3}-\frac{3(0)^2}{2}=0.
+    \]
+    Por tanto, el intercepto con el eje \(y\) es
+    \[
+    (0,0).
+    \]
+
+    \textbf{Con el eje \(x\):} hacemos \(y=0\), es decir, resolvemos \(f(x)=0\).
+    \[
+    \frac{x^3}{3}-\frac{3x^2}{2}=0.
+    \]
+    Factorizando:
+    \[
+    x^2\left(\frac{x}{3}-\frac{3}{2}\right)=0.
+    \]
+    De aquí se obtiene
+    \[
+    x=0 \qquad \text{o} \qquad x=\frac{9}{2}.
+    \]
+    Luego los interceptos con el eje \(x\) son
+    \[
+    (0,0), \qquad \left(\frac{9}{2},0\right).
+    \]
+
+    \item \textbf{Asíntotas.}
+
+    Como \(f\) es un polinomio, no tiene asíntotas.
+\end{enumerate}
+
+
+%Diapositiva 7
+\section*{Ejemplo 1}
+
+\textbf{4) Crecimiento y decrecimiento}
+
+\[
+f(x)=\frac{x^3}{3}-\frac{3x^2}{2}
+\]
+
+\[
+f'(x)=x^2-3x.
+\]
+
+La derivada existe para todo \(x\in\mathbb{R}\), por lo tanto los números críticos se obtienen resolviendo
+\[
+f'(x)=0.
+\]
+Así,
+\[
+x^2-3x=0
+\]
+\[
+x(x-3)=0
+\]
+\[
+x=0 \qquad \text{y} \qquad x=3.
+\]
+
+Por tanto, \(x=0\) y \(x=3\) son números críticos.
+
+Analizando el signo de \(f'(x)\):
+\[
+f'(x)>0 \quad \text{en }(-\infty,0),
+\]
+\[
+f'(x)<0 \quad \text{en }(0,3),
+\]
+\[
+f'(x)>0 \quad \text{en }(3,\infty).
+\]
+
+Entonces:
+\[
+f \text{ crece en }(-\infty,0)\cup(3,\infty),
+\]
+\[
+f \text{ decrece en }(0,3).
+\]
+
+\textbf{5) Extremos locales}
+
+Como \(f'\) cambia de signo de positivo a negativo en \(x=0\), allí hay un máximo local:
+\[
+f(0)=0.
+\]
+
+Como \(f'\) cambia de signo de negativo a positivo en \(x=3\), allí hay un mínimo local:
+\[
+f(3)=\frac{3^3}{3}-\frac{3(3)^2}{2}=9-\frac{27}{2}=-\frac{9}{2}.
+\]
+
+En consecuencia:
+\[
+\text{Máximo local en }(0,0),
+\]
+\[
+\text{Mínimo local en }\left(3,-\frac{9}{2}\right).
+\]
+
+
+%Diapositiva 8
+\section*{Ejemplo 1}
+
+Recordemos que
+\[
+f(x)=\frac{x^3}{3}-\frac{3x^2}{2},
+\qquad
+f'(x)=x^2-3x.
+\]
+
+\textbf{6) Concavidad}
+
+Calculamos la segunda derivada:
+\[
+f''(x)=2x-3.
+\]
+
+Buscamos los valores donde \(f''(x)=0\):
+\[
+2x-3=0
+\]
+\[
+x=\frac{3}{2}.
+\]
+
+Analizando el signo de \(f''(x)\):
+\[
+f''(x)<0 \quad \text{en }(-\infty,\tfrac{3}{2}),
+\]
+\[
+f''(x)>0 \quad \text{en }(\tfrac{3}{2},\infty).
+\]
+
+Por tanto,
+\[
+f \text{ es cóncava hacia abajo en }(-\infty,\tfrac{3}{2}),
+\]
+\[
+f \text{ es cóncava hacia arriba en }(\tfrac{3}{2},\infty).
+\]
+
+Además, como en \(x=\frac{3}{2}\) cambia la concavidad, allí hay un punto de inflexión.
+
+Su coordenada \(y\) es
+\[
+f\left(\frac{3}{2}\right)=\frac{\left(\frac{3}{2}\right)^3}{3}-\frac{3\left(\frac{3}{2}\right)^2}{2}
+=\frac{27}{24}-\frac{27}{8}
+=\frac{9}{8}-\frac{27}{8}
+=-\frac{18}{8}
+=-\frac{9}{4}.
+\]
+
+Luego el punto de inflexión es
+\[
+\left(\frac{3}{2},-\frac{9}{4}\right).
+\]
+
+
+%Diapositiva 9
+\section*{Ejemplo 1}
+
+\textbf{Resumen}
+
+Para la función
+\[
+f(x)=\frac{x^3}{3}-\frac{3x^2}{2},
+\]
+se tiene:
+
+\begin{enumerate}
+    \item \textbf{Dominio}
+    \[
+    D_f=\mathbb{R}.
+    \]
+
+    \item \textbf{Interceptos}
+    \[
+    (0,0), \qquad \left(\frac{9}{2},0\right).
+    \]
+
+    \item \textbf{Asíntotas}
+
+    No hay asíntotas.
+
+    \item \textbf{Crecimiento y decrecimiento}
+    \[
+    f \text{ crece en }(-\infty,0)\cup(3,\infty),
+    \]
+    \[
+    f \text{ decrece en }(0,3).
+    \]
+
+    \item \textbf{Extremos locales}
+    \[
+    \text{Máximo local en }(0,0),
+    \]
+    \[
+    \text{Mínimo local en }\left(3,-\frac{9}{2}\right).
+    \]
+
+    \item \textbf{Concavidad y punto de inflexión}
+    \[
+    f \text{ es cóncava hacia abajo en }(-\infty,\tfrac{3}{2}),
+    \]
+    \[
+    f \text{ es cóncava hacia arriba en }(\tfrac{3}{2},\infty),
+    \]
+    \[
+    \text{Punto de inflexión en }\left(\frac{3}{2},-\frac{9}{4}\right).
+    \]
+\end{enumerate}
+
+
+%Diapositiva 10
+\section*{Ejemplo 1}
+
+\[
+f(x)=\frac{x^3}{3}-\frac{3x^2}{2}
+\]
+
+Gráfica de la curva
+\[
+y=\frac{x^3}{3}-\frac{3x^2}{2}.
+\]
+
+% Aquí va la gráfica bosquejada en la hoja.

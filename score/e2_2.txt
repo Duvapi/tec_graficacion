@@ -1,0 +1,6 @@
+0.000000	5.358047	hasta_derivada
+5.358047	20.616354	hasta_num_criticos
+20.616354	29.083392	hasta_recta
+29.083392	41.701704	hasta_intevalos_crecimiento
+41.701704	60.548138	hasta_extremo1
+60.548138	68.212313	hasta_extremo2

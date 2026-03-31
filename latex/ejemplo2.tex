@@ -1,0 +1,278 @@
+%Diapositiva 1
+\section*{Ejemplo 2}
+
+Trazar la gráfica de la función
+\[
+f(x)=\frac{x^2-5x+4}{x^2}.
+\]
+
+\textbf{Solución.}
+
+\begin{enumerate}
+    \item \textbf{Dominio}
+    \[
+    \mathbb{R}-\{0\}.
+    \]
+
+    \item \textbf{Interceptos}
+
+    \textbf{Con eje vertical} (hacer \(x=0\)):
+    \[
+    f(0) \text{ no existe } \Rightarrow \text{ no hay intercepto.}
+    \]
+
+    \textbf{Con eje horizontal} (hacer \(y=0\) y despejar \(x\)):
+    \[
+    \frac{x^2-5x+4}{x^2}=0
+    \]
+    \[
+    \Leftrightarrow x\neq 0 \text{ y } x^2-5x+4=0
+    \]
+    \[
+    \Leftrightarrow (x-4)(x-1)=0
+    \]
+    \[
+    \Leftrightarrow x=4 \quad \text{o} \quad x=1.
+    \]
+
+    \[
+    x=4 \Rightarrow (4,0),
+    \qquad
+    x=1 \Rightarrow (1,0).
+    \]
+\end{enumerate}
+
+
+%Diapositiva 2
+\section*{Ejemplo 2}
+
+\begin{enumerate}
+    \setcounter{enumi}{2}
+    \item \textbf{Asíntotas}
+
+    \textbf{Asíntotas verticales}
+
+    \[
+    f(x)=\frac{x^2-5x+4}{x^2}.
+    \]
+
+    Solo \(x=0\) es candidata a asíntota vertical.
+
+    \[
+    \lim_{x\to 0}\frac{x^2-5x+4}{x^2}=\frac{4}{0}.
+    \]
+
+    \[
+    \lim_{x\to 0^+}\frac{x^2-5x+4}{x^2}=\infty
+    \Rightarrow x=0 \text{ es asíntota vertical.}
+    \]
+
+    \[
+    \lim_{x\to 0^-}\frac{x^2-5x+4}{x^2}=\infty.
+    \]
+
+    \textbf{Asíntotas horizontales}
+
+    \[
+    \lim_{x\to\infty}\frac{x^2-5x+4}{x^2}
+    =
+    \lim_{x\to\infty}\left(1-\frac{5}{x}+\frac{4}{x^2}\right)
+    =1.
+    \]
+
+    Lo mismo ocurre si \(x\to -\infty\).
+
+    Entonces
+    \[
+    y=1
+    \]
+    es asíntota horizontal cuando \(x\to\infty\) y cuando \(x\to -\infty\).
+\end{enumerate}
+
+
+%Diapositiva 3
+\section*{Ejemplo 2}
+
+\begin{enumerate}
+    \setcounter{enumi}{3}
+    \item \textbf{Crecimiento-decrecimiento}
+\end{enumerate}
+
+\[
+f(x)=\frac{x^2-5x+4}{x^2}
+=
+\frac{x^2}{x^2}-\frac{5x}{x^2}+\frac{4}{x^2}
+=
+1-\frac{5}{x}+\frac{4}{x^2}.
+\]
+
+\[
+f'(x)=\frac{5}{x^2}-\frac{8}{x^3}.
+\]
+
+\[
+f'(x) \text{ existe para todo } x\neq 0.
+\]
+
+\[
+f'(x)=0
+\Leftrightarrow
+\frac{5}{x^2}-\frac{8}{x^3}=0
+\Leftrightarrow
+\frac{5x-8}{x^3}=0
+\Leftrightarrow
+x=\frac{8}{5}.
+\]
+
+\[
+\Rightarrow x=\frac{8}{5} \text{ es número crítico.}
+\]
+
+\[
+\text{Signo de } f'(x):
+\quad
+(+)\text{ en }(-\infty,0),\quad
+(-)\text{ en }\left(0,\frac{8}{5}\right),\quad
+(+)\text{ en }\left(\frac{8}{5},\infty\right).
+\]
+
+Por tanto,
+\[
+f \text{ crece en }(-\infty,0)\text{ y }\left(\frac{8}{5},\infty\right),
+\]
+\[
+f \text{ decrece en }\left(0,\frac{8}{5}\right).
+\]
+
+\begin{enumerate}
+    \setcounter{enumi}{4}
+    \item \textbf{Extremos locales}
+\end{enumerate}
+
+En \(x=\frac{8}{5}\) hay mínimo local.
+
+
+%Diapositiva 4
+\section*{Ejemplo 2}
+
+Recordemos que
+\[
+f(x)=\frac{x^2-5x+4}{x^2}
+\qquad \text{y} \qquad
+f'(x)=\frac{5x-8}{x^3}.
+\]
+
+\begin{enumerate}
+    \setcounter{enumi}{5}
+    \item \textbf{Concavidad}
+\end{enumerate}
+
+\[
+f'(x)=\frac{5}{x^2}-\frac{8}{x^3}.
+\]
+
+\[
+f''(x)=-\frac{10}{x^3}+\frac{24}{x^4}
+=
+\frac{-10x+24}{x^4}.
+\]
+
+\[
+f''(x) \text{ existe para todo } x\neq 0.
+\]
+
+\[
+f''(x)=0
+\Leftrightarrow
+\frac{-10x+24}{x^4}=0
+\Leftrightarrow
+x=\frac{24}{10}=\frac{12}{5}.
+\]
+
+\[
+\text{Signo de } f''(x):
+\quad
+(+)\text{ en }(-\infty,0),\quad
+(+)\text{ en }\left(0,\frac{12}{5}\right),\quad
+(-)\text{ en }\left(\frac{12}{5},\infty\right).
+\]
+
+Entonces
+\[
+f \text{ es cóncava hacia arriba en }(-\infty,0)\text{ y }\left(0,\frac{12}{5}\right),
+\]
+\[
+f \text{ es cóncava hacia abajo en }\left(\frac{12}{5},\infty\right).
+\]
+
+En \(x=\frac{12}{5}\) hay punto de inflexión.
+
+
+%Diapositiva 5
+\section*{Ejemplo 2}
+
+\textbf{Resumen}
+
+\begin{enumerate}
+    \item Dominio
+    \[
+    D_f=\mathbb{R}-\{0\}.
+    \]
+
+    \item Interceptos
+    \[
+    (1,0), \quad (4,0).
+    \]
+
+    \item Asíntotas
+    \[
+    x=0,
+    \qquad
+    y=1.
+    \]
+
+    \item Crecimiento-decrecimiento
+    \[
+    f \text{ crece en }(-\infty,0)\text{ y }\left(\frac{8}{5},\infty\right),
+    \]
+    \[
+    f \text{ decrece en }\left(0,\frac{8}{5}\right).
+    \]
+
+    \item Extremos locales
+
+    Hay mínimo local en \(x=\frac{8}{5}\) y es
+    \[
+    f\left(\frac{8}{5}\right)=-\frac{9}{16}=-0.5625.
+    \]
+
+    \item Concavidad y puntos de inflexión
+    \[
+    f \text{ es cóncava hacia arriba en }(-\infty,0)\text{ y }\left(0,\frac{12}{5}\right),
+    \]
+    \[
+    f \text{ es cóncava hacia abajo en }\left(\frac{12}{5},\infty\right).
+    \]
+
+    En \(x=\frac{12}{5}\) hay un punto de inflexión, y
+    \[
+    f\left(\frac{12}{5}\right)=-\frac{7}{18}\approx -0.3889.
+    \]
+\end{enumerate}
+
+
+%Diapositiva 6
+\section*{Ejemplo 2}
+
+\[
+f(x)=\frac{x^2-5x+4}{x^2}.
+\]
+
+Gráfica de \(y=f(x)\).
+
+% En el bosquejo aparecen marcados:
+% - la asíntota vertical x=0,
+% - la asíntota horizontal y=1,
+% - los interceptos (1,0) y (4,0),
+% - el mínimo local en x=8/5,
+% - el punto de inflexión en x=12/5.

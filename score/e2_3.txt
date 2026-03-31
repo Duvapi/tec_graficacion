@@ -1,0 +1,5 @@
+0.000000	5.347117	recordatorio
+5.347117	15.583026	hasta_eq2
+15.583026	30.707728	hasta_signo_der
+30.707728	38.422854	hasta_conc_arriba
+38.422854	51.043265	hasta_punto_inflexion

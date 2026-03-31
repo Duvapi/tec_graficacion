@@ -1,0 +1,4 @@
+0.000000	9.846588	hasta_texto_critico
+9.876608	28.274904	hasta_eq3
+28.258317	47.882034	hasta_decrece
+47.882034	56.737959	hasta_extremo2
