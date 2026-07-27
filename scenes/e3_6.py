@@ -186,5 +186,5 @@ class E3_6(Scene):
 
 
 # Renderizar
-# manim -pql scenes/e3_6.py E3_6
+# manim -pqm scenes/e3_6.py E3_6
 

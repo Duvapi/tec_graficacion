@@ -1,1 +1,1 @@
-0.000000	11.572245	duracion_total
+0.000000	10.739542	duracion_total

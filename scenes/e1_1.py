@@ -17,7 +17,7 @@ class E1_1(Scene):
         # =========================================================
         # 1. CABECERA
         # =========================================================
-        titulo = Tex("Técnicas de graficación", color=YELLOW).scale(BASE_SCALE)
+        titulo = Tex("Técnicas de graficación", color=YELLOW).scale(BASE_SCALE*1.5)
         pregunta = Tex(
             r"¿Tabular es una técnica suficiente para describir la gráfica de una curva?"
         ).scale(BASE_SCALE)
@@ -156,5 +156,5 @@ class E1_1(Scene):
 
 
 # Renderizar
-# manim -pql scenes/e1_1.py E1_1
+# manim -pqm scenes/e1_1.py E1_1
 

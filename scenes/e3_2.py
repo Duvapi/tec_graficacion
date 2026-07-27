@@ -62,10 +62,10 @@ class E3_2(Scene):
             r"f(x)=\frac{x^2-5x+4}{x^2}=1-\frac{5}{x}+\frac{4}{x^2}"
         ).scale(BASE_SCALE)
         lim_inf = MathTex(
-            r"\lim_{x\to\infty} f(x)=\lim_{x\to\infty}1-\frac{5}{x}+\frac{4}{x^2}=1"
+            r"\lim_{x\to\infty} f(x)=\lim_{x\to\infty} \left(1-\frac{5}{x}+\frac{4}{x^2}\right)=1"
         ).scale(BASE_SCALE)
         lim_minf = MathTex(
-            r"\lim_{x\to-\infty} f(x)=\lim_{x\to-\infty}1-\frac{5}{x}+\frac{4}{x^2}=1"
+            r"\lim_{x\to-\infty} f(x)=\lim_{x\to-\infty} \left(1-\frac{5}{x}+\frac{4}{x^2}\right)=1"
         ).scale(BASE_SCALE)
         concl_horizontal = MathTex(
             r"y=1 \text{ es asíntota horizontal.}",
@@ -142,5 +142,5 @@ class E3_2(Scene):
 
 
 # Renderizar
-# manim -pql scenes/e3_2.py E3_2
+# manim -pqm scenes/e3_2.py E3_2
 

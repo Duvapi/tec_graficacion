@@ -119,5 +119,5 @@ class E2_5(Scene):
 
 
 # Renderizar
-# manim -pql scenes/e2_5.py E2_5
+# manim -pqm scenes/e2_5.py E2_5
 

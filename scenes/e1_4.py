@@ -121,5 +121,5 @@ class E1_4(Scene):
 
 
 # Renderizar
-# manim -pql scenes/e1_4.py E1_4
+# manim -pqm scenes/e1_4.py E1_4
 

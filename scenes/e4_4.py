@@ -95,4 +95,4 @@ class E4_4(Scene):
 
 
 # Renderizar
-# manim -pql scenes/e4_4.py E4_4
+# manim -pqm scenes/e4_4.py E4_4
